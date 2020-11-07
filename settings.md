@@ -4,7 +4,7 @@
 
 **Example**:
 
-![command example](https://i.ninjalabs.dev/gpx75lu.png)
+![command example](https://i.ninjalabs.dev/5tvo31n.png)
 
 ### Sub Commands
 
